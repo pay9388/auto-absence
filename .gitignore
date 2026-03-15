@@ -1,5 +1,22 @@
-.venv/
+# Python
 __pycache__/
 *.pyc
-.DS_Store
+*.pyo
 
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 테스트·개발용 파일
+analysis/
+*.csv
+# 루트의 출력 hwpx만 제외 (assets/template.hwpx 는 추적)
+/*.hwpx
+
+# 편집기·툴 설정
+.vscode/
+.claude/
+
+# 기타
+*.log
