@@ -21,8 +21,10 @@
 
 > Python 설치 없이 바로 사용 가능합니다.
 
-1. [Releases](../../releases) 페이지에서 `결석신고서_생성기.exe` 다운로드
+1. [Releases](https://github.com/pay9388/auto-absence/releases) 페이지에서 `결석신고서_생성기.exe` 다운로드
 2. 파일을 더블클릭하여 실행
+
+> ⚠️ 현재 exe 파일은 준비 중입니다. 아래 방법 2로 먼저 사용해주세요.
 
 ### 방법 2 — Python 소스 직접 실행
 
